@@ -1,2 +1,5 @@
 hello git
 i am naleth
+git is fun
+gits is fun
+git is fun
